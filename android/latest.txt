@@ -1,0 +1,10 @@
+signature=MEYCIQDBBEyt0CsZzGhRcE0JYU7Ea9eKS0TuJ9HlRDDpW9ZIbAIhAJGQOkcMAE6ebpHwCLe2kLuYGq60/twpgCYgqwa5/IGi
+format=1
+code=30
+name=1.0.30
+date=2026-12-15
+notes=手機與 Windows 共用 GitHub 更新頻道，手機連線失敗時改用 Google Drive。新增清單簽章、套件與版本驗證，保留差分更新。
+apk=1zVapU_lTXd_DIxRRivGkTOMItU6b5ey-|7606559|85f166035272948265692199865d2a5a30426202c089dbd2ba89dcb5331abd91
+patch.29=1Dvy3-nzRHxv0yC-ITau0hAxjgcmaoGvQ|1729223|f180aae6bbb76274ea2137b887a9f772925e6b8ddc5bbd3e9979a480a45a38b4
+patch.28=1WOAEQkcMjw_JQMt2pcAv9M-qNxOawrQb|2022016|c0be2db64d4cdf419c31c62e04a91cfdfe6f0b9014b0ee12e67ab7d9c21b1c14
+patch.27=1_QlAR-rv1EnfIbzwv1MMluuyePmc0xSt|2022284|e664d066115da6ae320ef62e206069ea3b4102ab0cbd695fd64744b48f4d6e35
